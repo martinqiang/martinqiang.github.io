@@ -24,7 +24,10 @@ description: >- # this means to ignore newlines until "baseurl:"
   Blog site covering travels, engineering, and music. Made by Martin Q.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: martinqiang
+#twitter_username: martinqiang
+#facebook_username: martinqiang
+#instagram_username: martin.qiang
+linkedin_username: martinqiang
 github_username:  martinqiang
 
 # Build settings
